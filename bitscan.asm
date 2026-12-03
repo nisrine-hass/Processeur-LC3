@@ -1,0 +1,15 @@
+
+.ORIG x3000
+
+LD R0,nbr1
+BSB R1,R0
+BSF R2,R0
+
+
+
+
+nbr1:   .FILL x0018
+
+
+
+.END
